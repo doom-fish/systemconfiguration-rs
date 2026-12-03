@@ -9,7 +9,7 @@ description = "Safe Rust bindings for Apple's SystemConfiguration framework via 
 authors = ["Per Johansson <per@doom.fish>"]
 keywords = ["systemconfiguration", "macos", "network", "reachability", "apple"]
 categories = ["api-bindings", "network-programming", "os::macos-apis"]
-rust-version = "1.82"
+rust-version = "1.83"
 readme = "README.md"
 build = "build.rs"
 include = [
@@ -43,9 +43,9 @@ raw-ffi = []
 async = []
 
 [dependencies]
-apple-cf = { path = "../apple-cf-rs", version = ">=0.11, <0.12", default-features = false, features = ["cg", "dispatch"] }
+apple-cf = { path = "../apple-cf-rs", version = "0.12.0", default-features = false, features = ["cg", "dispatch"] }
 libc = "0.2"
-doom-fish-utils = { path = "../doom-fish-utils", version = ">=0.4.1, <0.5" }
+doom-fish-utils = { path = "../doom-fish-utils", version = "0.5.0" }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 
